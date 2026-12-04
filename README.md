@@ -55,7 +55,3 @@ The main objective of this project is to develop a simple expense management app
 **Shubhashree Ghosh**
 
 - GitHub: [shubhashreegh0sh](https://github.com/shubhashreegh0sh)
-
----
-
-⭐ If you find this project useful, feel free to explore the repository!

@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Amethysta&family=Felipa&family=Lobster&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Quicksand:wght@300..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Amethysta", serif;
+}
+
+body {
+    background: #a1e2b0;
+    color: #333;
+}
+#logo{
+    border-radius: 2px solid;
+}
+
+header {
+    background: #054203;
+    color: white;
+    padding: 20px;
+    font-size: 23px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 480px;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+    text-align: center;
+
+}
+
+header p {
+    text-align: center;
+}
+
+header #logo {
+    position: absolute;
+    left: 20px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+
+/* Summary */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.income p {
+    color: rgb(10, 88, 10);
+}
+
+.expense p {
+    color: rgb(211, 17, 17);
+}
+
+
+/* Form */
+
+.transaction-form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.transaction-form h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+input, select, button {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+#date{
+    text-transform:uppercase;
+}
+
+
+input, select{
+    color: gray;
+}
+ 
+input:not(:placeholder-shown){
+    color: black;
+}
+
+input[type="date"] {
+    color: gray;
+} 
+
+select.selected,
+input[type="date"].selected {
+    color: black;
+}
+
+
+button {
+    color: #073505;
+    background-color: white;
+    border: 2px solid #110d56 ;
+    cursor: pointer;
+    font-weight: 600;
+    
+}
+
+button:hover {
+    background-color: #073505;
+    color: white;
+}
+
+
+/* History */
+
+.history {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.history h2 {
+    margin-bottom: 20px;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.transaction-info h3 {
+    margin-bottom: 5px;
+}
+
+.transaction-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+.transaction-amount {
+    font-weight: bold;
+}
+
+.income-amount {
+    color: green;
+}
+
+.expense-amount {
+    color: red;
+}
+
+.transaction-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.transaction-actions button {
+    padding: 6px auto ;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+
